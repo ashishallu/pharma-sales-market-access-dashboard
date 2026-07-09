@@ -1,4 +1,4 @@
-# Medicare Part D — Pharma Sales & Market Access Dashboard
+# Medicare Part D - Pharma Sales & Market Access Dashboard
 
 **CMS Medicare Part D public data · Python · Streamlit · Power BI**
 
